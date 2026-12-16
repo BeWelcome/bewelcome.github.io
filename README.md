@@ -1,8 +1,5 @@
-bewelcome.github.io 
+# bewelcome.github.io
 
-Design and documents home
-===================
+Forwards <https://bewelcome.github.io/> to <https://github.com/BeWelcome>, where developers find the introduction to our projects.
 
-BeWelcome GitHub pages site: [bewelcome.github.io](bewelcome.github.io) 
-
-This is not currently used, but might be in the future.
+Keep the `images` folder: the README of [rox](https://github.com/BeWelcome/rox) shows a picture from it.
